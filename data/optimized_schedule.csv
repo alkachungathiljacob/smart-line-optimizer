@@ -1,0 +1,31 @@
+scenario,station_id,station_name,shift,scheduled_units
+Baseline,ST-01,Cell Prep & Coating,S1,132
+Baseline,ST-01,Cell Prep & Coating,S2,132
+Baseline,ST-01,Cell Prep & Coating,S3,132
+Baseline,ST-02,Electrode Winding,S1,121
+Baseline,ST-02,Electrode Winding,S2,121
+Baseline,ST-02,Electrode Winding,S3,121
+Baseline,ST-03,Assembly & Welding,S1,104
+Baseline,ST-03,Assembly & Welding,S2,104
+Baseline,ST-03,Assembly & Welding,S3,104
+Baseline,ST-04,Electrolyte Filling,S1,126
+Baseline,ST-04,Electrolyte Filling,S2,126
+Baseline,ST-04,Electrolyte Filling,S3,126
+Baseline,ST-05,Formation & Grading,S1,115
+Baseline,ST-05,Formation & Grading,S2,115
+Baseline,ST-05,Formation & Grading,S3,115
+ST03_Relieved_15pct,ST-01,Cell Prep & Coating,S1,132
+ST03_Relieved_15pct,ST-01,Cell Prep & Coating,S2,132
+ST03_Relieved_15pct,ST-01,Cell Prep & Coating,S3,132
+ST03_Relieved_15pct,ST-02,Electrode Winding,S1,121
+ST03_Relieved_15pct,ST-02,Electrode Winding,S2,121
+ST03_Relieved_15pct,ST-02,Electrode Winding,S3,121
+ST03_Relieved_15pct,ST-03,Assembly & Welding,S1,119
+ST03_Relieved_15pct,ST-03,Assembly & Welding,S2,119
+ST03_Relieved_15pct,ST-03,Assembly & Welding,S3,119
+ST03_Relieved_15pct,ST-04,Electrolyte Filling,S1,126
+ST03_Relieved_15pct,ST-04,Electrolyte Filling,S2,126
+ST03_Relieved_15pct,ST-04,Electrolyte Filling,S3,126
+ST03_Relieved_15pct,ST-05,Formation & Grading,S1,115
+ST03_Relieved_15pct,ST-05,Formation & Grading,S2,115
+ST03_Relieved_15pct,ST-05,Formation & Grading,S3,115
